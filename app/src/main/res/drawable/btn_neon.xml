@@ -1,0 +1,10 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Neon Yellow -->
+    <solid android:color="#e3fc03"/>
+
+    <!-- Rounded Corners -->
+    <corners android:radius="11dp"/>
+
+</shape>
